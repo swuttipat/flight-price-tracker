@@ -169,6 +169,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-CAN,BKK,CAN,China,Guangzhou,5942,THB
 2026-12-14,BKK-CAN,BKK,CAN,China,Guangzhou,5942,THB
 2026-12-15,BKK-CAN,BKK,CAN,China,Guangzhou,5612,THB
+2026-12-16,BKK-CAN,BKK,CAN,China,Guangzhou,5614,THB
 2026-06-11,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2563,THB
 2026-06-12,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2563,THB
 2026-06-13,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2563,THB
@@ -339,6 +340,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2481,THB
 2026-12-14,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2474,THB
 2026-12-15,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2474,THB
+2026-12-16,BKK-CEI,BKK,CEI,Thailand,Chiang Rai,2353,THB
 2026-06-11,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,2553,THB
 2026-06-12,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,2152,THB
 2026-06-13,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,2152,THB
@@ -509,6 +511,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,1663,THB
 2026-12-14,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,1108,THB
 2026-12-15,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,1108,THB
+2026-12-16,BKK-CNX,BKK,CNX,Thailand,Chiang Mai,1108,THB
 2026-06-11,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4074,THB
 2026-06-12,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4074,THB
 2026-06-13,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4074,THB
@@ -679,6 +682,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4229,THB
 2026-12-14,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4229,THB
 2026-12-15,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4528,THB
+2026-12-16,BKK-DAD,BKK,DAD,Vietnam,Da Nang,4528,THB
 2026-06-11,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4865,THB
 2026-06-12,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4823,THB
 2026-06-13,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4823,THB
@@ -849,6 +853,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4906,THB
 2026-12-14,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4906,THB
 2026-12-15,BKK-HAN,BKK,HAN,Vietnam,Hanoi,4906,THB
+2026-12-16,BKK-HAN,BKK,HAN,Vietnam,Hanoi,5051,THB
 2026-06-11,BKK-HKT,BKK,HKT,Thailand,Phuket,910,THB
 2026-06-12,BKK-HKT,BKK,HKT,Thailand,Phuket,906,THB
 2026-06-13,BKK-HKT,BKK,HKT,Thailand,Phuket,906,THB
@@ -1019,6 +1024,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-HKT,BKK,HKT,Thailand,Phuket,1019,THB
 2026-12-14,BKK-HKT,BKK,HKT,Thailand,Phuket,1016,THB
 2026-12-15,BKK-HKT,BKK,HKT,Thailand,Phuket,1016,THB
+2026-12-16,BKK-HKT,BKK,HKT,Thailand,Phuket,1018,THB
 2026-06-11,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),12742,THB
 2026-06-12,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),12922,THB
 2026-06-13,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),12915,THB
@@ -1189,6 +1195,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),11841,THB
 2026-12-14,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),11841,THB
 2026-12-15,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),11841,THB
+2026-12-16,BKK-HND,BKK,HND,Japan,Tokyo (Haneda),11879,THB
 2026-06-11,BKK-KBV,BKK,KBV,Thailand,Krabi,1666,THB
 2026-06-12,BKK-KBV,BKK,KBV,Thailand,Krabi,1819,THB
 2026-06-13,BKK-KBV,BKK,KBV,Thailand,Krabi,1819,THB
@@ -1359,6 +1366,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-KBV,BKK,KBV,Thailand,Krabi,1054,THB
 2026-12-14,BKK-KBV,BKK,KBV,Thailand,Krabi,1054,THB
 2026-12-15,BKK-KBV,BKK,KBV,Thailand,Krabi,1024,THB
+2026-12-16,BKK-KBV,BKK,KBV,Thailand,Krabi,1024,THB
 2026-06-11,BKK-KIX,BKK,KIX,Japan,Osaka,10808,THB
 2026-06-12,BKK-KIX,BKK,KIX,Japan,Osaka,10808,THB
 2026-06-13,BKK-KIX,BKK,KIX,Japan,Osaka,10808,THB
@@ -1529,6 +1537,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-KIX,BKK,KIX,Japan,Osaka,11562,THB
 2026-12-14,BKK-KIX,BKK,KIX,Japan,Osaka,11966,THB
 2026-12-15,BKK-KIX,BKK,KIX,Japan,Osaka,10259,THB
+2026-12-16,BKK-KIX,BKK,KIX,Japan,Osaka,10259,THB
 2026-06-11,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10281,THB
 2026-06-12,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10281,THB
 2026-06-13,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10281,THB
@@ -1699,6 +1708,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10877,THB
 2026-12-14,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10877,THB
 2026-12-15,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10877,THB
+2026-12-16,BKK-NRT,BKK,NRT,Japan,Tokyo (Narita),10877,THB
 2026-06-11,BKK-PEK,BKK,PEK,China,Beijing,8761,THB
 2026-06-12,BKK-PEK,BKK,PEK,China,Beijing,8761,THB
 2026-06-13,BKK-PEK,BKK,PEK,China,Beijing,8761,THB
@@ -1869,6 +1879,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-PEK,BKK,PEK,China,Beijing,7461,THB
 2026-12-14,BKK-PEK,BKK,PEK,China,Beijing,7461,THB
 2026-12-15,BKK-PEK,BKK,PEK,China,Beijing,7761,THB
+2026-12-16,BKK-PEK,BKK,PEK,China,Beijing,7761,THB
 2026-06-11,BKK-PVG,BKK,PVG,China,Shanghai,7669,THB
 2026-06-12,BKK-PVG,BKK,PVG,China,Shanghai,7126,THB
 2026-06-13,BKK-PVG,BKK,PVG,China,Shanghai,7123,THB
@@ -2039,6 +2050,7 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-PVG,BKK,PVG,China,Shanghai,6162,THB
 2026-12-14,BKK-PVG,BKK,PVG,China,Shanghai,6162,THB
 2026-12-15,BKK-PVG,BKK,PVG,China,Shanghai,6162,THB
+2026-12-16,BKK-PVG,BKK,PVG,China,Shanghai,6162,THB
 2026-06-11,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,5363,THB
 2026-06-12,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,5363,THB
 2026-06-13,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,5139,THB
@@ -2209,3 +2221,4 @@ date,route,origin,destination,country,city,price,currency
 2026-12-13,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,4996,THB
 2026-12-14,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,4996,THB
 2026-12-15,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,5077,THB
+2026-12-16,BKK-SGN,BKK,SGN,Vietnam,Ho Chi Minh City,5077,THB
